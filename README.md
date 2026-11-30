@@ -2,7 +2,7 @@ Olá! Sou Robson de Mattos 👋
 Sobre mim
 Sou estudante de Redes de Computadores, com interesse em infraestrutura de redes, suporte técnico e segurança da informação.
 
-Atualmente, sou empregado da Fiel Soluções, com atuação profissional na Superintendência de Seguros Privados - SUSEP.
+Atualmente, trabalho na Fiel Soluções, com atuação profissional na Superintendência de Seguros Privados - SUSEP.
 
 Estou desenvolvendo este perfil para reunir projetos acadêmicos, atividades práticas e conhecimentos adquiridos durante minha formação na área de Tecnologia da Informação.
 
@@ -18,4 +18,3 @@ Desenvolver meus conhecimentos técnicos e adquirir novas experiências profissi
 
 Contato
 LinkedIn: www.linkedin.com/in/robson-mattos-b58639215
-
